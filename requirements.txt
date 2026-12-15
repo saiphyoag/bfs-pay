@@ -1,0 +1,30 @@
+# ==========================================================
+#  BFS Pay - Banking and Financial System   (requirements)
+# ==========================================================
+# This is a PHP + MySQL project, NOT a Python project:
+# there is nothing to install with pip, npm or composer.
+# Install the software below (easiest way: XAMPP, see README.md).
+
+# ---------- Server software ----------
+PHP            >= 7.4          # tested with PHP 8.3
+MySQL          >= 5.7          # or MariaDB >= 10.3 (InnoDB, utf8mb4)
+Apache         >= 2.4          # or use PHP's built-in server for testing
+phpMyAdmin     (optional)      # for importing database.sql
+
+# ---------- Required PHP extensions ----------
+# (all are enabled by default in XAMPP)
+pdo
+pdo_mysql
+mbstring
+json
+session
+
+# ---------- Browser (customer + admin) ----------
+# Any modern browser: Chrome, Edge, Firefox, Safari, Samsung Internet
+# QR scanning needs Chrome/Edge (BarcodeDetector) and HTTPS or localhost
+
+# ---------- Bundled library (already included, no install) ----------
+qrcode-generator 2.0.4         # MIT license, assets/qrcode.js (QR codes for Receive)
+
+# ---------- Recommended one-step setup ----------
+XAMPP 8.x for Windows / Linux / macOS   https://www.apachefriends.org
